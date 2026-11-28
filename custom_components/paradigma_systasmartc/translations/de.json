@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Paradigma-Heizung",
+        "description": "Lokale Direktverbindung über TCP-Port 7260 mit Sensoren und Endbenutzer-Einstellungen.",
+        "data": {
+          "host": "IP-Adresse des Reglers",
+          "password": "Regler-Passwort (macPass)",
+          "port": "TCP-Port",
+          "scan_interval": "Abfrageintervall (Sekunden)",
+          "include_all_params": "Alle aktiven Regler-Parameter als Sensoren anlegen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Regler fehlgeschlagen. IP-Adresse, Port und maximale Verbindungsanzahl (max. 3) prüfen.",
+      "invalid_auth": "Regler-Passwort ist falsch (Entschlüsselung fehlgeschlagen).",
+      "unknown": "Unerwarteter Fehler bei der Verbindung."
+    },
+    "abort": {
+      "already_configured": "Dieser Regler ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen – Paradigma-Heizung",
+        "data": {
+          "scan_interval": "Abfrageintervall (Sekunden)",
+          "include_all_params": "Alle aktiven Regler-Parameter als Sensoren anlegen"
+        }
+      }
+    }
+  }
+}

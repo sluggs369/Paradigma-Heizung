@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Paradigma-Heizung",
+        "description": "Local direct TCP connection on port 7260 with read-only sensors and end-user settings.",
+        "data": {
+          "host": "Controller IP address",
+          "password": "Controller password (macPass)",
+          "port": "TCP port",
+          "scan_interval": "Polling interval (seconds)",
+          "include_all_params": "Expose all active controller parameters as sensors"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to controller. Check IP, port, and concurrent connection limit (max 3).",
+      "invalid_auth": "Invalid controller password (decryption failed).",
+      "unknown": "Unexpected error while connecting."
+    },
+    "abort": {
+      "already_configured": "This controller is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options – Paradigma-Heizung",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "include_all_params": "Expose all active controller parameters as sensors"
+        }
+      }
+    }
+  }
+}
